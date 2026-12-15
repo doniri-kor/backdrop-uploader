@@ -1,1 +1,77 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Backdrop Uploader</title><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}h1{font-size:26px}h2{font-size:18px;margin-top:28px}</style></head><body><h1>Backdrop Uploader</h1><p>Private tool for the Backdrop Songs channel.</p><ul><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Backdrop Uploader – send your own music videos to TikTok as drafts</title>
+<meta name="description" content="Backdrop Uploader is a desktop tool for the Backdrop Songs channel. It sends the channel's own finished videos to TikTok as drafts and shows the channel's own video stats.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="favicon-180.png" alt="Backdrop Uploader icon">
+  <span class="name">Backdrop Uploader</span>
+  <nav><a href="#features">Features</a><a href="#how">How it works</a><a href="#permissions">Permissions</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <img src="icon.png" alt="Backdrop Uploader app icon">
+  <div>
+    <span class="badge">Desktop app · Windows</span>
+    <h1>Your finished music videos, waiting in your TikTok drafts.</h1>
+    <p>Backdrop Uploader is the publishing tool of the Backdrop Songs channel. When a video is finished, it sends it to the channel's own TikTok account as a draft. You open the TikTok app, check it, add the caption and post it yourself.</p>
+    <p>It also reads the channel's own public video stats, so you can see which songs people actually listen to.</p>
+  </div>
+</div></div>
+
+<section id="features"><div class="wrap">
+  <h2>Features</h2>
+  <div class="grid">
+    <div class="card"><h3>Send as draft, never auto-post</h3><p>Videos go to your TikTok inbox as drafts (Content Posting API, <code>video.upload</code>). Nothing is published until you open TikTok and press Post.</p></div>
+    <div class="card"><h3>Ready-made captions</h3><p>Each video comes with its caption and hashtags in a text file next to it, in the video's own language, ready to paste in the TikTok editor.</p></div>
+    <div class="card"><h3>Your own stats in one place</h3><p>Reads your own public videos and their counts (<code>video.list</code>): views, likes, comments, shares, matched to the video they came from.</p></div>
+    <div class="card"><h3>Safe limits</h3><p>At most 5 drafts per 24 hours, a log of every request, and login tokens kept only on your own computer.</p></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><b>Connect once.</b> Start the TikTok login in the app. TikTok opens in your browser, you approve, and the browser returns to the app on this computer (<code>127.0.0.1</code>).</li>
+    <li><b>Finish a video.</b> The channel's production tool makes a vertical 9:16 version of each song video with its caption.</li>
+    <li><b>Send as draft.</b> The app uploads the file in parts and TikTok puts it in your inbox. The app waits until TikTok confirms the draft arrived.</li>
+    <li><b>Post it yourself.</b> Open the TikTok app, tap the inbox notice, edit if you like, paste the caption and post.</li>
+    <li><b>See how it does.</b> A few days later the app reads your public videos' counts and shows them next to the video.</li>
+  </ol>
+</div></section>
+
+<section id="permissions"><div class="wrap">
+  <h2>TikTok permissions we use</h2>
+  <table>
+    <tr><th>Product / scope</th><th>Why the app needs it</th></tr>
+    <tr><td>Login Kit · <code>user.info.basic</code></td><td>Shows the connected account's display name, so you can see the right account is connected before anything is sent.</td></tr>
+    <tr><td>Content Posting API · <code>video.upload</code></td><td>Sends your finished video to your own TikTok inbox as a draft. The app never posts directly.</td></tr>
+    <tr><td><code>video.list</code></td><td>Reads your own public videos and their counts to show which videos are watched.</td></tr>
+  </table>
+  <p>No data of other TikTok users is read. Nothing is sold or shared. Details: <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a>.</p>
+</div></section>
+
+<section id="who"><div class="wrap">
+  <h2>Who it is for</h2>
+  <p>Backdrop Uploader is made for and used by the Backdrop Songs channel, which publishes gentle song videos for focus and rest in several languages on YouTube and TikTok. Only the channel owner's own TikTok account is connected. There is no sign-up and no web login on this site: the app runs on the owner's Windows computer.</p>
+  <p>Questions: <a href="mailto:doniri@gmail.com">doniri@gmail.com</a></p>
+</div></section>
+
+<footer><div class="wrap">
+  <img src="favicon-32.png" alt="">
+  <span>© 2026 Backdrop Songs · Backdrop Uploader</span>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+  <a href="mailto:doniri@gmail.com">Contact</a>
+</div></footer>
+</body>
+</html>
